@@ -2,7 +2,7 @@
 
 ## [Descargar para Android](https://github.com/zem-coder/tomauno-descargas/releases/latest/download/TomaUno-Cliente.apk)
 
-**Versión actual: 0.52.148** · Aplicación oficial de TomaUno Cliente.
+**Versión actual: 0.52.149** · Aplicación oficial de TomaUno Cliente.
 
 1. Abre el enlace de descarga desde tu teléfono o tablet Android.
 2. Abre el archivo descargado y sigue las instrucciones de instalación de Android.
